@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
-  "edition_at": "2026-12-01T11:01:34.914333Z",
+  "date": "2026-12-02",
+  "edition_at": "2026-12-02T17:41:18.418391Z",
   "status": "PARTIAL",
   "fixture": false,
   "verification_status": "LIVE-VERIFIED",
@@ -17,7 +17,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": "No sources succeeded or configured"
     },
     "funds": {
@@ -28,7 +28,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": "No critical source configured"
     },
     "crypto": {
@@ -39,7 +39,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": "No critical source configured"
     },
     "macro": {
@@ -52,7 +52,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": null
     },
     "bonds": {
@@ -65,7 +65,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": null
     },
     "fx": {
@@ -77,7 +77,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": null
     },
     "commodities": {
@@ -86,7 +86,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": "No sources succeeded or configured"
     },
     "derivatives": {
@@ -97,24 +97,24 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-01T11:01:34.914333Z",
+      "checked_at": "2026-12-02T17:41:18.418391Z",
       "reason": "No critical source configured"
     }
   },
   "filter_summary": {
-    "filtered_count": 49,
-    "total_count": 63
+    "filtered_count": 48,
+    "total_count": 64
   },
   "stories": [
     {
-      "id": "ced38aab47980a9fdb5dbcc8",
-      "original_title": "Piero Cipollone: Interview with The Banker",
+      "id": "01a5c416ba7047a46d097dfc",
+      "original_title": "Philip R. Lane: Interview with Die Zeit",
       "publisher": "ECB",
       "source_id": "ecb",
-      "canonical_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "canonical_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "event_at": null,
-      "published_at": "2026-12-01T08:00:00Z",
-      "retrieved_at": "2026-12-01T11:01:34.914333Z",
+      "published_at": "2026-12-02T16:00:00Z",
+      "retrieved_at": "2026-12-02T17:41:18.418391Z",
       "corrected_at": null,
       "publication_precision": "instant",
       "original_language": "en",
@@ -129,14 +129,14 @@
       "identifiers": [],
       "permitted_excerpt": "",
       "primary_source_links": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
       ],
       "access_restrictions": "public metadata; open publisher for document",
       "collection_status": "SUCCEEDED",
       "provenance": {
         "source_url": "https://www.ecb.europa.eu/rss/press.html",
-        "document_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-        "retrieved_at": "2026-12-01T11:01:34.914333Z",
+        "document_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+        "retrieved_at": "2026-12-02T17:41:18.418391Z",
         "fixture": false,
         "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
         "original_asset_classes": [
@@ -155,7 +155,7 @@
       "evidence_modifiers": [],
       "claims": [],
       "event_key": null,
-      "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "material_update": false,
       "topic_outcome": "KEEP",
       "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
@@ -166,16 +166,16 @@
       "cluster_sources": [
         {
           "publisher": "ECB",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-          "published_at": "2026-12-01T08:00:00Z",
-          "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+          "published_at": "2026-12-02T16:00:00Z",
+          "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
         }
       ],
       "independent_origins": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
       ],
       "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
-      "cluster_id": "48221d8893ea1bc8a5efbb11",
+      "cluster_id": "2051d0d15fbe000e82144b3f",
       "score_components": {
         "significance": 2,
         "novelty": 5,
@@ -185,27 +185,294 @@
       },
       "editorial_score": 3.75,
       "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 4/5.",
-      "what_happened": "ECB published: Piero Cipollone: Interview with The Banker",
+      "what_happened": "ECB published: Philip R. Lane: Interview with Die Zeit",
       "why_it_matters": {
         "origin": "UNAVAILABLE",
         "text": "Explanation unavailable today",
-        "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+        "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
+      },
+      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
+      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
+    },
+    {
+      "id": "5070fbb0b4ec611392977aab",
+      "original_title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "publisher": "ECB",
+      "source_id": "ecb",
+      "canonical_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "event_at": null,
+      "published_at": "2026-12-02T15:00:00Z",
+      "retrieved_at": "2026-12-02T17:41:18.418391Z",
+      "corrected_at": null,
+      "publication_precision": "instant",
+      "original_language": "en",
+      "display_language": "en",
+      "source_tier": "P",
+      "content_type": "official_disclosure",
+      "asset_classes": [
+        "macro",
+        "bonds",
+        "fx"
+      ],
+      "identifiers": [],
+      "permitted_excerpt": "",
+      "primary_source_links": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+      ],
+      "access_restrictions": "public metadata; open publisher for document",
+      "collection_status": "SUCCEEDED",
+      "provenance": {
+        "source_url": "https://www.ecb.europa.eu/rss/press.html",
+        "document_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+        "retrieved_at": "2026-12-02T17:41:18.418391Z",
+        "fixture": false,
+        "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
+        "original_asset_classes": [
+          "macro",
+          "bonds",
+          "fx"
+        ]
+      },
+      "event_type": "speech",
+      "explanation_source": "UNAVAILABLE",
+      "evidence_kind": "confirmed event",
+      "fixture": false,
+      "data_revision": "unknown",
+      "substantive_reviewed": false,
+      "instrument_context": {},
+      "evidence_modifiers": [],
+      "claims": [],
+      "event_key": null,
+      "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "material_update": false,
+      "topic_outcome": "KEEP",
+      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
+      "topic_matched_terms": [],
+      "eligibility": "VERIFIED",
+      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
+      "disagreements": [],
+      "cluster_sources": [
+        {
+          "publisher": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+          "published_at": "2026-12-02T15:00:00Z",
+          "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+        }
+      ],
+      "independent_origins": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+      ],
+      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
+      "cluster_id": "fb42cdbef0206537d469051b",
+      "score_components": {
+        "significance": 2,
+        "novelty": 5,
+        "timeliness": 5,
+        "breadth": 4,
+        "educational_value": 4
+      },
+      "editorial_score": 3.75,
+      "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 4/5.",
+      "what_happened": "ECB published: Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "why_it_matters": {
+        "origin": "UNAVAILABLE",
+        "text": "Explanation unavailable today",
+        "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+      },
+      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
+      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
+    },
+    {
+      "id": "6b888ae6370638d343b43ce0",
+      "original_title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "publisher": "ECB",
+      "source_id": "ecb",
+      "canonical_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "event_at": null,
+      "published_at": "2026-12-02T08:40:00Z",
+      "retrieved_at": "2026-12-02T17:41:18.418391Z",
+      "corrected_at": null,
+      "publication_precision": "instant",
+      "original_language": "en",
+      "display_language": "en",
+      "source_tier": "P",
+      "content_type": "official_disclosure",
+      "asset_classes": [
+        "macro",
+        "bonds",
+        "fx"
+      ],
+      "identifiers": [],
+      "permitted_excerpt": "",
+      "primary_source_links": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+      ],
+      "access_restrictions": "public metadata; open publisher for document",
+      "collection_status": "SUCCEEDED",
+      "provenance": {
+        "source_url": "https://www.ecb.europa.eu/rss/press.html",
+        "document_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+        "retrieved_at": "2026-12-02T17:41:18.418391Z",
+        "fixture": false,
+        "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
+        "original_asset_classes": [
+          "macro",
+          "bonds",
+          "fx"
+        ]
+      },
+      "event_type": "speech",
+      "explanation_source": "UNAVAILABLE",
+      "evidence_kind": "confirmed event",
+      "fixture": false,
+      "data_revision": "unknown",
+      "substantive_reviewed": false,
+      "instrument_context": {},
+      "evidence_modifiers": [],
+      "claims": [],
+      "event_key": null,
+      "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "material_update": false,
+      "topic_outcome": "KEEP",
+      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
+      "topic_matched_terms": [],
+      "eligibility": "VERIFIED",
+      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
+      "disagreements": [],
+      "cluster_sources": [
+        {
+          "publisher": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+          "published_at": "2026-12-02T08:40:00Z",
+          "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+        }
+      ],
+      "independent_origins": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+      ],
+      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
+      "cluster_id": "a7a36b3571c4e2b6fec07d31",
+      "score_components": {
+        "significance": 2,
+        "novelty": 5,
+        "timeliness": 5,
+        "breadth": 4,
+        "educational_value": 4
+      },
+      "editorial_score": 3.75,
+      "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 4/5.",
+      "what_happened": "ECB published: Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "why_it_matters": {
+        "origin": "UNAVAILABLE",
+        "text": "Explanation unavailable today",
+        "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+      },
+      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
+      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
+    },
+    {
+      "id": "8b8076f20ed9f649536913c1",
+      "original_title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "publisher": "ECB",
+      "source_id": "ecb",
+      "canonical_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "event_at": null,
+      "published_at": "2026-12-02T17:30:00Z",
+      "retrieved_at": "2026-12-02T17:41:18.418391Z",
+      "corrected_at": null,
+      "publication_precision": "instant",
+      "original_language": "en",
+      "display_language": "en",
+      "source_tier": "P",
+      "content_type": "official_disclosure",
+      "asset_classes": [
+        "macro",
+        "bonds",
+        "fx"
+      ],
+      "identifiers": [],
+      "permitted_excerpt": "",
+      "primary_source_links": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+      ],
+      "access_restrictions": "public metadata; open publisher for document",
+      "collection_status": "SUCCEEDED",
+      "provenance": {
+        "source_url": "https://www.ecb.europa.eu/rss/press.html",
+        "document_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+        "retrieved_at": "2026-12-02T17:41:18.418391Z",
+        "fixture": false,
+        "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
+        "original_asset_classes": [
+          "macro",
+          "bonds",
+          "fx"
+        ]
+      },
+      "event_type": "speech",
+      "explanation_source": "UNAVAILABLE",
+      "evidence_kind": "confirmed event",
+      "fixture": false,
+      "data_revision": "unknown",
+      "substantive_reviewed": false,
+      "instrument_context": {},
+      "evidence_modifiers": [],
+      "claims": [],
+      "event_key": null,
+      "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "material_update": false,
+      "topic_outcome": "KEEP",
+      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
+      "topic_matched_terms": [],
+      "eligibility": "VERIFIED",
+      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
+      "disagreements": [],
+      "cluster_sources": [
+        {
+          "publisher": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+          "published_at": "2026-12-02T17:30:00Z",
+          "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+        }
+      ],
+      "independent_origins": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+      ],
+      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
+      "cluster_id": "aa975dfef31e508f1c095938",
+      "score_components": {
+        "significance": 2,
+        "novelty": 5,
+        "timeliness": 5,
+        "breadth": 4,
+        "educational_value": 4
+      },
+      "editorial_score": 3.75,
+      "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 4/5.",
+      "what_happened": "ECB published: Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "why_it_matters": {
+        "origin": "UNAVAILABLE",
+        "text": "Explanation unavailable today",
+        "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
       },
       "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
       "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
     }
   ],
   "top_ids": [
-    "ced38aab47980a9fdb5dbcc8"
+    "6b888ae6370638d343b43ce0",
+    "5070fbb0b4ec611392977aab",
+    "01a5c416ba7047a46d097dfc",
+    "8b8076f20ed9f649536913c1"
   ],
   "learning": {
-    "id": "gdp",
-    "term": "Gross domestic product",
-    "explanation": "GDP measures production within an economy over a period. It does not describe every aspect of living standards.",
+    "id": "unemployment",
+    "term": "Unemployment rate",
+    "explanation": "The unemployment rate measures unemployed people as a share of the labour force under a specific statistical definition.",
     "event_types": [
-      "research"
+      "employment"
     ],
-    "url": "https://www.bea.gov/resources/learning-center/what-to-know-gdp",
+    "url": "https://www.bls.gov/cps/cps_htgm.htm",
     "review_status": "needs human review",
     "reviewed_by": null,
     "reviewed_at": null,
