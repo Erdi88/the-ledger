@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-03",
+    "path": "editions/2026-12-03.json",
+    "sha256": "73d57dab5b4509d7312478a3e887b5129e056c8af8b1f4655e1f3316b2371b86"
+  },
+  {
     "date": "2026-12-02",
     "path": "editions/2026-12-02.json",
     "sha256": "3cda85e0314ef1500fe586b7011d3e7e024140d68f0af9b1e01c9070e47e103a"
