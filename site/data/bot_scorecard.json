@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T06:53:59Z",
+ "generated_at": "2026-12-10T10:34:31Z",
  "disclaimer": "Research experiment, not investment advice. Predictions are statistical guesses with no guarantee. Past results do not predict future ones.",
  "totals": {
-  "predictions": 120,
+  "predictions": 180,
   "resolved": 0,
-  "pending": 120
+  "pending": 180
  },
  "by_horizon": {
   "1m": {
@@ -40,506 +40,71 @@
  },
  "recent": [
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-10",
    "ticker": "YAR.OL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-09",
    "call": "UP",
-   "p_up": 0.591,
-   "price": 399.9,
+   "p_up": 0.601,
+   "price": 382.4,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
     {
      "feature": "dd_252",
      "pushes": "up",
-     "value": -0.3014
+     "value": -0.332
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.1852
     },
     {
      "feature": "is_no",
      "pushes": "down",
      "value": 1.0
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.1407
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-10",
    "ticker": "YAR.OL",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-11",
    "call": "UP",
-   "p_up": 0.621,
-   "price": 399.9,
+   "p_up": 0.659,
+   "price": 382.4,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
     {
      "feature": "rel_63",
      "pushes": "up",
-     "value": -0.1407
+     "value": -0.1852
     },
     {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
     },
     {
      "feature": "ma_gap_200",
      "pushes": "down",
-     "value": -0.1244
+     "value": -0.1596
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "XOM",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.613,
-   "price": 163.985,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.5714
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
-    },
-    {
-     "feature": "is_no",
-     "pushes": "up",
-     "value": 0.0
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "XOM",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.62,
-   "price": 163.985,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.5714
-    },
-    {
-     "feature": "mkt_mom_63",
-     "pushes": "down",
-     "value": -0.0326
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "WMT",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.557,
-   "price": 128.16,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.2406
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0427
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "WMT",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "ABSTAIN",
-   "p_up": 0.547,
-   "price": 128.16,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.2406
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_63",
-     "pushes": "up",
-     "value": 0.208
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "V",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.577,
-   "price": 432.055,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1765
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0085
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "down",
-     "value": 0.3882
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "V",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.617,
-   "price": 432.055,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1765
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "down",
-     "value": 0.3882
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "UNH",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.633,
-   "price": 355.3,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.073
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "down",
-     "value": 0.359
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "UNH",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.634,
-   "price": 355.3,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.073
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_63",
-     "pushes": "down",
-     "value": -0.1055
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-10",
    "ticker": "TEL.OL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.577,
-   "price": 134.3,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.1985
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "down",
-     "value": -0.031
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "TEL.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.595,
-   "price": 134.3,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "up",
-     "value": -0.0673
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "SUBC.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.578,
-   "price": 383.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.6805
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1584
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "SUBC.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.589,
-   "price": 383.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1584
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.6805
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "STB.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.586,
-   "price": 206.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0058
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.188
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "STB.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.613,
-   "price": 206.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.188
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "SALM.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.55,
-   "price": 581.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.288
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "down",
-     "value": 0.0059
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "SALM.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-01-09",
    "call": "UP",
    "p_up": 0.572,
-   "price": 581.0,
+   "price": 132.5,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
@@ -549,145 +114,473 @@
      "value": 1.0
     },
     {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
+     "feature": "vol_63",
+     "pushes": "up",
+     "value": 0.2013
     },
     {
-     "feature": "mkt_mom_63",
-     "pushes": "down",
-     "value": -0.0391
+     "feature": "dd_252",
+     "pushes": "up",
+     "value": -0.1982
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "PG",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.559,
-   "price": 173.935,
+   "made_at": "2026-12-10",
+   "ticker": "TEL.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.628,
+   "price": 132.5,
    "red_flags": [],
-   "margin_of_safety": false,
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0515
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "SUBC.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.569,
+   "price": 386.2,
+   "red_flags": [],
+   "margin_of_safety": null,
    "drivers": [
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.2185
+     "value": 0.2277
     },
     {
-     "feature": "dd_252",
+     "feature": "mom_252_skip21",
+     "pushes": "up",
+     "value": 0.657
+    },
+    {
+     "feature": "is_no",
      "pushes": "down",
-     "value": 0.0
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "SUBC.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.619,
+   "price": 386.2,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2277
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "STB.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "UP",
+   "p_up": 0.586,
+   "price": 203.0,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
     },
     {
      "feature": "vol_63",
      "pushes": "up",
-     "value": 0.2078
+     "value": 0.1928
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0222
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "PG",
+   "made_at": "2026-12-10",
+   "ticker": "STB.OL",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-11",
    "call": "UP",
-   "p_up": 0.574,
-   "price": 173.935,
+   "p_up": 0.645,
+   "price": 203.0,
    "red_flags": [],
-   "margin_of_safety": false,
+   "margin_of_safety": null,
    "drivers": [
     {
-     "feature": "rel_63",
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
      "pushes": "down",
-     "value": 0.2185
+     "value": 1.0
     },
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_63",
-     "pushes": "up",
-     "value": 0.1859
+     "value": 0.0515
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "PEP",
+   "made_at": "2026-12-10",
+   "ticker": "SALM.OL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.601,
-   "price": 142.94,
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.549,
+   "price": 598.5,
    "red_flags": [],
-   "margin_of_safety": false,
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0197
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1443
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "SALM.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.61,
+   "price": 598.5,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0515
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "ORK.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.545,
+   "price": 108.8,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.1677
+    },
+    {
+     "feature": "vol_63",
+     "pushes": "up",
+     "value": 0.1847
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "ORK.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.586,
+   "price": 108.8,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.1677
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "NHY.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.604,
+   "price": 65.84,
+   "red_flags": [
+    "down more than 40% from 1y high (falling knife)"
+   ],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "dd_252",
+     "pushes": "up",
+     "value": -0.4488
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.25
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "NHY.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "ABSTAIN",
+   "p_up": 0.663,
+   "price": 65.84,
+   "red_flags": [
+    "down more than 40% from 1y high (falling knife)"
+   ],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.25
+    },
+    {
+     "feature": "ma_gap_200",
+     "pushes": "down",
+     "value": -0.2571
+    },
+    {
+     "feature": "mom_126",
+     "pushes": "up",
+     "value": -0.3586
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "MOWI.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.53,
+   "price": 235.6,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.1519
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0025
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "MOWI.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.58,
+   "price": 235.6,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.1519
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "GJF.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "ABSTAIN",
+   "p_up": 0.56,
+   "price": 290.0,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0156
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1443
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "GJF.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.62,
+   "price": 290.0,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0515
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "EQNR.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "UP",
+   "p_up": 0.597,
+   "price": 390.0,
+   "red_flags": [],
+   "margin_of_safety": null,
    "drivers": [
     {
      "feature": "mom_252_skip21",
-     "pushes": "down",
-     "value": -0.0227
+     "pushes": "up",
+     "value": 0.7361
     },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
-    },
-    {
-     "feature": "debt_to_equity",
-     "pushes": "down",
-     "value": 2.2714
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "PEP",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.608,
-   "price": 142.94,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "debt_to_equity",
-     "pushes": "down",
-     "value": 2.2714
-    },
-    {
-     "feature": "mkt_mom_63",
-     "pushes": "down",
-     "value": -0.0326
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "ORK.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.55,
-   "price": 109.0,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
     {
      "feature": "is_no",
      "pushes": "down",
@@ -695,32 +588,85 @@
     },
     {
      "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.0861
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "EQNR.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.657,
+   "price": 390.0,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.0861
+    },
+    {
+     "feature": "mom_252_skip21",
+     "pushes": "up",
+     "value": 0.7361
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "DNB.OL",
+   "horizon": "1m",
+   "due_date": "2027-01-09",
+   "call": "UP",
+   "p_up": 0.577,
+   "price": 325.6,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
      "pushes": "down",
-     "value": 0.1539
+     "value": 1.0
     },
     {
      "feature": "vol_63",
      "pushes": "up",
-     "value": 0.1895
+     "value": 0.1577
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0127
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "ORK.OL",
+   "made_at": "2026-12-10",
+   "ticker": "DNB.OL",
    "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "ABSTAIN",
-   "p_up": 0.56,
-   "price": 109.0,
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.646,
+   "price": 325.6,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
     {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1539
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
     },
     {
      "feature": "is_no",
@@ -730,209 +676,495 @@
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0575
+     "value": 0.0515
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "NHY.OL",
+   "made_at": "2026-12-10",
+   "ticker": "AKRBP.OL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.618,
-   "price": 68.04,
-   "red_flags": [
-    "down more than 40% from 1y high (falling knife)"
-   ],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "dd_252",
-     "pushes": "up",
-     "value": -0.4304
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.2906
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "up",
-     "value": -0.3984
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "NHY.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "ABSTAIN",
-   "p_up": 0.629,
-   "price": 68.04,
-   "red_flags": [
-    "down more than 40% from 1y high (falling knife)"
-   ],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.2906
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "up",
-     "value": -0.3984
-    },
-    {
-     "feature": "mom_63",
-     "pushes": "down",
-     "value": -0.2756
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "MSFT",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-09",
    "call": "UP",
-   "p_up": 0.619,
-   "price": 474.645,
+   "p_up": 0.607,
+   "price": 315.7,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    },
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.1441
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1443
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-10",
+   "ticker": "AKRBP.OL",
+   "horizon": "3m",
+   "due_date": "2027-03-11",
+   "call": "UP",
+   "p_up": 0.649,
+   "price": 315.7,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "up",
+     "value": -0.1441
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1443
+    },
+    {
+     "feature": "is_no",
+     "pushes": "down",
+     "value": 1.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "XOM",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "UP",
+   "p_up": 0.595,
+   "price": 163.31,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "mom_252_skip21",
+     "pushes": "up",
+     "value": 0.4488
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    },
+    {
+     "feature": "is_no",
+     "pushes": "up",
+     "value": 0.0
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "XOM",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.652,
+   "price": 163.31,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    },
+    {
+     "feature": "mkt_mom_63",
+     "pushes": "down",
+     "value": -0.0439
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "WMT",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "ABSTAIN",
+   "p_up": 0.557,
+   "price": 126.22,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
-     "feature": "tnx_chg_63",
+     "feature": "rel_63",
      "pushes": "down",
-     "value": 0.276
+     "value": 0.2377
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
     },
     {
      "feature": "div_yield",
      "pushes": "down",
-     "value": 0.0077
-    },
-    {
-     "feature": "is_no",
-     "pushes": "up",
-     "value": 0.0
+     "value": 0.0074
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "MSFT",
+   "made_at": "2026-12-09",
+   "ticker": "WMT",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.582,
-   "price": 474.645,
+   "p_up": 0.583,
+   "price": 126.22,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2377
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
+     "value": 0.0634
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "V",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "ABSTAIN",
+   "p_up": 0.56,
+   "price": 439.72,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2436
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": 0.0
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "V",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.638,
+   "price": 439.72,
+   "red_flags": [],
+   "margin_of_safety": null,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2436
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "UNH",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "UP",
+   "p_up": 0.616,
+   "price": 359.68,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    },
+    {
+     "feature": "vol_63",
+     "pushes": "down",
+     "value": 0.3593
+    },
+    {
+     "feature": "mom_126",
+     "pushes": "up",
+     "value": -0.101
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "UNH",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.662,
+   "price": 359.68,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    },
+    {
+     "feature": "mom_126",
+     "pushes": "up",
+     "value": -0.101
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "PG",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "ABSTAIN",
+   "p_up": 0.562,
+   "price": 176.53,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2869
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0031
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "PG",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.631,
+   "price": 176.53,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "rel_63",
+     "pushes": "down",
+     "value": 0.2869
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "PEP",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "UP",
+   "p_up": 0.607,
+   "price": 136.46,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    },
+    {
+     "feature": "mom_252_skip21",
+     "pushes": "down",
+     "value": 0.0039
+    },
+    {
+     "feature": "debt_to_equity",
+     "pushes": "down",
+     "value": 2.2714
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "PEP",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.643,
+   "price": 136.46,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    },
+    {
+     "feature": "debt_to_equity",
+     "pushes": "down",
+     "value": 2.2714
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "MSFT",
+   "horizon": "1m",
+   "due_date": "2027-01-08",
+   "call": "UP",
+   "p_up": 0.608,
+   "price": 457.89,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    },
+    {
+     "feature": "div_yield",
+     "pushes": "down",
+     "value": 0.0079
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "up",
+     "value": -0.1746
+    }
+   ],
+   "result": null
+  },
+  {
+   "made_at": "2026-12-09",
+   "ticker": "MSFT",
+   "horizon": "3m",
+   "due_date": "2027-03-10",
+   "call": "UP",
+   "p_up": 0.639,
+   "price": 457.89,
+   "red_flags": [],
+   "margin_of_safety": false,
+   "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
     },
     {
      "feature": "mkt_mom_63",
      "pushes": "down",
-     "value": -0.0326
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
+     "value": -0.0439
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "MOWI.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.54,
-   "price": 229.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1324
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0238
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "MOWI.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "ABSTAIN",
-   "p_up": 0.563,
-   "price": 229.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.1324
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "MCD",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "ABSTAIN",
-   "p_up": 0.452,
-   "price": 276.915,
+   "p_up": 0.437,
+   "price": 282.3,
    "red_flags": [],
    "margin_of_safety": true,
    "drivers": [
     {
      "feature": "fcf_yield",
      "pushes": "down",
-     "value": 36223.0604
+     "value": 35532.0918
     },
     {
      "feature": "buyback_yield",
      "pushes": "up",
-     "value": 10363.8481
+     "value": 10166.1537
     },
     {
      "feature": "debt_to_equity",
@@ -943,25 +1175,25 @@
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "MCD",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "DOWN",
-   "p_up": 0.381,
-   "price": 276.915,
+   "p_up": 0.41,
+   "price": 282.3,
    "red_flags": [],
    "margin_of_safety": true,
    "drivers": [
     {
      "feature": "fcf_yield",
      "pushes": "down",
-     "value": 36223.0604
+     "value": 35532.0918
     },
     {
      "feature": "buyback_yield",
      "pushes": "up",
-     "value": 10363.8481
+     "value": 10166.1537
     },
     {
      "feature": "debt_to_equity",
@@ -972,107 +1204,112 @@
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "KO",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "UP",
-   "p_up": 0.604,
-   "price": 95.4101,
+   "p_up": 0.59,
+   "price": 96.08,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.1799
-    },
-    {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1263
+     "value": 0.1505
     },
     {
-     "feature": "dd_252",
+     "feature": "vol_63",
+     "pushes": "up",
+     "value": 0.1782
+    },
+    {
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": -0.0356
+     "value": -0.1666
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "KO",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.627,
-   "price": 95.4101,
+   "p_up": 0.669,
+   "price": 96.08,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1263
+     "value": 0.1505
     },
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "net_margin",
-     "pushes": "up",
-     "value": 0.2734
+     "value": 0.0634
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "JPM",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "ABSTAIN",
-   "p_up": 0.62,
-   "price": 326.35,
+   "p_up": 0.631,
+   "price": 312.69,
    "red_flags": [
     "negative free cash flow"
    ],
    "margin_of_safety": true,
    "drivers": [
     {
-     "feature": "tnx_chg_63",
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": 0.276
+     "value": -0.1666
     },
     {
      "feature": "rel_63",
      "pushes": "up",
-     "value": -0.0467
+     "value": -0.0672
     },
     {
      "feature": "vol_63",
      "pushes": "up",
-     "value": 0.2266
+     "value": 0.2242
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "JPM",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "ABSTAIN",
-   "p_up": 0.646,
-   "price": 326.35,
+   "p_up": 0.679,
+   "price": 312.69,
    "red_flags": [
     "negative free cash flow"
    ],
    "margin_of_safety": true,
    "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
     {
      "feature": "net_margin",
      "pushes": "up",
@@ -1081,82 +1318,77 @@
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.0467
+     "value": 0.0634
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "JNJ",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "UP",
-   "p_up": 0.592,
-   "price": 267.83,
+   "p_up": 0.581,
+   "price": 266.58,
    "red_flags": [],
    "margin_of_safety": true,
    "drivers": [
     {
-     "feature": "tnx_chg_63",
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": 0.276
+     "value": -0.1666
+    },
+    {
+     "feature": "mom_252_skip21",
+     "pushes": "up",
+     "value": 0.4217
     },
     {
      "feature": "is_no",
      "pushes": "up",
      "value": 0.0
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.3388
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "JNJ",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.601,
-   "price": 267.83,
+   "p_up": 0.624,
+   "price": 266.58,
    "red_flags": [],
    "margin_of_safety": true,
    "drivers": [
     {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
+     "feature": "usdnok_chg_63",
+     "pushes": "down",
+     "value": 0.0634
+    },
+    {
      "feature": "net_margin",
      "pushes": "up",
      "value": 0.2846
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "eps_growth",
-     "pushes": "down",
-     "value": 0.905
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "HD",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "ABSTAIN",
-   "p_up": 0.549,
-   "price": 357.06,
+   "p_up": 0.54,
+   "price": 350.62,
    "red_flags": [
     "high leverage (debt/equity > 2.5)"
    ],
@@ -1165,7 +1397,7 @@
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1619
+     "value": 0.1985
     },
     {
      "feature": "debt_to_equity",
@@ -1173,21 +1405,21 @@
      "value": 3.8552
     },
     {
-     "feature": "tnx_chg_63",
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": 0.276
+     "value": -0.1666
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "HD",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "ABSTAIN",
-   "p_up": 0.55,
-   "price": 357.06,
+   "p_up": 0.586,
+   "price": 350.62,
    "red_flags": [
     "high leverage (debt/equity > 2.5)"
    ],
@@ -1196,377 +1428,203 @@
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1619
+     "value": 0.1985
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
     },
     {
      "feature": "debt_to_equity",
      "pushes": "down",
      "value": 3.8552
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "GOOGL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "UP",
-   "p_up": 0.624,
-   "price": 293.615,
+   "p_up": 0.633,
+   "price": 282.54,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
      "feature": "dd_252",
      "pushes": "up",
-     "value": -0.2698
+     "value": -0.2968
     },
     {
      "feature": "vol_63",
      "pushes": "down",
-     "value": 0.4207
+     "value": 0.4208
     },
     {
      "feature": "rel_63",
      "pushes": "up",
-     "value": -0.0959
+     "value": -0.1059
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "GOOGL",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.661,
-   "price": 293.615,
+   "p_up": 0.662,
+   "price": 282.54,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
      "feature": "rel_63",
      "pushes": "up",
-     "value": -0.0959
+     "value": -0.1059
     },
     {
      "feature": "net_margin",
      "pushes": "up",
      "value": 0.3281
-    },
-    {
-     "feature": "mom_126",
-     "pushes": "up",
-     "value": -0.1811
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "GJF.OL",
+   "made_at": "2026-12-09",
+   "ticker": "CVX",
    "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "ABSTAIN",
-   "p_up": 0.564,
-   "price": 286.4,
+   "due_date": "2027-01-08",
+   "call": "UP",
+   "p_up": 0.578,
+   "price": 212.37,
    "red_flags": [],
-   "margin_of_safety": null,
+   "margin_of_safety": false,
    "drivers": [
     {
+     "feature": "mom_252_skip21",
+     "pushes": "up",
+     "value": 0.457
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "down",
+     "value": -0.1666
+    },
+    {
      "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
+     "pushes": "up",
      "value": 0.0
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.288
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "GJF.OL",
+   "made_at": "2026-12-09",
+   "ticker": "CVX",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.591,
-   "price": 286.4,
+   "p_up": 0.671,
+   "price": 212.37,
    "red_flags": [],
-   "margin_of_safety": null,
+   "margin_of_safety": false,
    "drivers": [
     {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
     },
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0575
+     "value": 0.0634
     },
     {
      "feature": "mkt_mom_63",
      "pushes": "down",
-     "value": -0.0391
+     "value": -0.0439
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "EQNR.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.6,
-   "price": 402.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.8718
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.288
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "EQNR.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.603,
-   "price": 402.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.8718
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "DNB.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.589,
-   "price": 328.1,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.1567
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0036
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "DNB.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.613,
-   "price": 328.1,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    },
-    {
-     "feature": "vol_63",
-     "pushes": "up",
-     "value": 0.1567
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "CVX",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.606,
-   "price": 216.8,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.5349
-    },
-    {
-     "feature": "tnx_chg_63",
-     "pushes": "down",
-     "value": 0.276
-    },
-    {
-     "feature": "is_no",
-     "pushes": "up",
-     "value": 0.0
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "CVX",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.632,
-   "price": 216.8,
-   "red_flags": [],
-   "margin_of_safety": false,
-   "drivers": [
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.5349
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "down",
-     "value": 0.0648
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "COST",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "ABSTAIN",
-   "p_up": 0.565,
-   "price": 1089.51,
+   "p_up": 0.561,
+   "price": 1081.25,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.2407
-    },
-    {
-     "feature": "dd_252",
-     "pushes": "down",
-     "value": -0.0076
+     "value": 0.2776
     },
     {
      "feature": "vol_63",
      "pushes": "up",
-     "value": 0.1893
+     "value": 0.1886
+    },
+    {
+     "feature": "dd_252",
+     "pushes": "down",
+     "value": -0.0215
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "COST",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.612,
-   "price": 1089.51,
+   "p_up": 0.656,
+   "price": 1081.25,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.2407
+     "value": 0.2776
+    },
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
     },
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mom_63",
-     "pushes": "up",
-     "value": 0.2082
+     "value": 0.0634
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "BRK-B",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "ABSTAIN",
-   "p_up": 0.568,
-   "price": 573.71,
+   "p_up": 0.567,
+   "price": 571.49,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
@@ -1578,24 +1636,24 @@
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1681
+     "value": 0.1711
     },
     {
      "feature": "vol_63",
      "pushes": "up",
-     "value": 0.1504
+     "value": 0.1553
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "BRK-B",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.591,
-   "price": 573.71,
+   "p_up": 0.644,
+   "price": 571.49,
    "red_flags": [],
    "margin_of_safety": null,
    "drivers": [
@@ -1607,31 +1665,31 @@
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1681
+     "value": 0.1711
     },
     {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0537
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "AMZN",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "UP",
-   "p_up": 0.595,
-   "price": 262.27,
+   "p_up": 0.601,
+   "price": 257.55,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
-     "feature": "tnx_chg_63",
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": 0.276
+     "value": -0.1666
     },
     {
      "feature": "profit_years",
@@ -1641,22 +1699,27 @@
     {
      "feature": "vol_63",
      "pushes": "down",
-     "value": 0.3505
+     "value": 0.3517
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "AMZN",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.603,
-   "price": 262.27,
+   "p_up": 0.633,
+   "price": 257.55,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
+    {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
     {
      "feature": "profit_years",
      "pushes": "up",
@@ -1665,128 +1728,65 @@
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "mkt_mom_63",
-     "pushes": "down",
-     "value": -0.0326
+     "value": 0.0634
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
-   "ticker": "AKRBP.OL",
-   "horizon": "1m",
-   "due_date": "2027-01-01",
-   "call": "UP",
-   "p_up": 0.61,
-   "price": 324.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "mom_252_skip21",
-     "pushes": "up",
-     "value": 0.5975
-    },
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.0794
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
-   "ticker": "AKRBP.OL",
-   "horizon": "3m",
-   "due_date": "2027-03-03",
-   "call": "UP",
-   "p_up": 0.608,
-   "price": 324.2,
-   "red_flags": [],
-   "margin_of_safety": null,
-   "drivers": [
-    {
-     "feature": "rel_63",
-     "pushes": "up",
-     "value": -0.0794
-    },
-    {
-     "feature": "is_no",
-     "pushes": "down",
-     "value": 1.0
-    },
-    {
-     "feature": "usdnok_chg_63",
-     "pushes": "down",
-     "value": 0.0575
-    }
-   ],
-   "result": null
-  },
-  {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "AAPL",
    "horizon": "1m",
-   "due_date": "2027-01-01",
+   "due_date": "2027-01-08",
    "call": "UP",
-   "p_up": 0.588,
-   "price": 351.65,
+   "p_up": 0.586,
+   "price": 352.27,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
      "feature": "dd_252",
      "pushes": "down",
-     "value": -0.0192
+     "value": -0.0175
     },
     {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1155
+     "value": 0.1235
     },
     {
-     "feature": "tnx_chg_63",
+     "feature": "brent_chg_63",
      "pushes": "down",
-     "value": 0.276
+     "value": -0.1666
     }
    ],
    "result": null
   },
   {
-   "made_at": "2026-12-02",
+   "made_at": "2026-12-09",
    "ticker": "AAPL",
    "horizon": "3m",
-   "due_date": "2027-03-03",
+   "due_date": "2027-03-10",
    "call": "UP",
-   "p_up": 0.639,
-   "price": 351.65,
+   "p_up": 0.665,
+   "price": 352.27,
    "red_flags": [],
    "margin_of_safety": false,
    "drivers": [
     {
+     "feature": "brent_chg_63",
+     "pushes": "up",
+     "value": -0.1666
+    },
+    {
      "feature": "rel_63",
      "pushes": "down",
-     "value": 0.1155
+     "value": 0.1235
     },
     {
      "feature": "usdnok_chg_63",
      "pushes": "down",
-     "value": 0.0537
-    },
-    {
-     "feature": "pb",
-     "pushes": "up",
-     "value": 46.1795
+     "value": 0.0634
     }
    ],
    "result": null
