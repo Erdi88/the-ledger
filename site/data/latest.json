@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
-  "edition_at": "2026-12-10T10:34:45.080536Z",
+  "date": "2026-12-11",
+  "edition_at": "2026-12-11T11:39:56.080273Z",
   "status": "PARTIAL",
   "fixture": false,
   "verification_status": "LIVE-VERIFIED",
@@ -17,7 +17,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": "No sources succeeded or configured"
     },
     "funds": {
@@ -28,7 +28,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": "No critical source configured"
     },
     "crypto": {
@@ -39,11 +39,11 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": "No critical source configured"
     },
     "macro": {
-      "state": "CHECKED_WITH_STORIES",
+      "state": "CHECKED_QUIET",
       "degraded": false,
       "checked_sources": [
         "Federal Reserve",
@@ -52,11 +52,11 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": null
     },
     "bonds": {
-      "state": "CHECKED_WITH_STORIES",
+      "state": "CHECKED_QUIET",
       "degraded": false,
       "checked_sources": [
         "Federal Reserve",
@@ -65,11 +65,11 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": null
     },
     "fx": {
-      "state": "CHECKED_WITH_STORIES",
+      "state": "CHECKED_QUIET",
       "degraded": false,
       "checked_sources": [
         "Federal Reserve",
@@ -77,7 +77,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": null
     },
     "commodities": {
@@ -86,7 +86,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": "No sources succeeded or configured"
     },
     "derivatives": {
@@ -97,299 +97,30 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-10T10:34:45.080536Z",
+      "checked_at": "2026-12-11T11:39:56.080273Z",
       "reason": "No critical source configured"
     }
   },
   "filter_summary": {
-    "filtered_count": 51,
+    "filtered_count": 50,
     "total_count": 66
   },
-  "stories": [
-    {
-      "id": "8855bc9babf29b29ce20c7e5",
-      "original_title": "Federal Reserve issues FOMC statement",
-      "publisher": "Federal Reserve",
-      "source_id": "fed",
-      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "event_at": null,
-      "published_at": "2026-12-09T19:00:00Z",
-      "retrieved_at": "2026-12-10T10:34:45.080536Z",
-      "corrected_at": null,
-      "publication_precision": "instant",
-      "original_language": "en",
-      "display_language": "en",
-      "source_tier": "P",
-      "content_type": "official_disclosure",
-      "asset_classes": [
-        "macro",
-        "bonds",
-        "fx"
-      ],
-      "identifiers": [],
-      "permitted_excerpt": "",
-      "primary_source_links": [
-        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      ],
-      "access_restrictions": "public metadata; open publisher for document",
-      "collection_status": "SUCCEEDED",
-      "provenance": {
-        "source_url": "https://www.federalreserve.gov/feeds/press_all.xml",
-        "document_id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "retrieved_at": "2026-12-10T10:34:45.080536Z",
-        "fixture": false,
-        "terms_note": "Reviewed 2026-11-25: US government work; Federal Reserve permits use of its press content. Headline and link only.",
-        "original_asset_classes": [
-          "macro",
-          "bonds",
-          "fx"
-        ]
-      },
-      "event_type": "rate_decision",
-      "explanation_source": "UNAVAILABLE",
-      "evidence_kind": "confirmed event",
-      "fixture": false,
-      "data_revision": "unknown",
-      "substantive_reviewed": false,
-      "instrument_context": {},
-      "evidence_modifiers": [],
-      "claims": [],
-      "event_key": null,
-      "origin_id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "material_update": false,
-      "topic_outcome": "KEEP",
-      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
-      "topic_matched_terms": [],
-      "eligibility": "VERIFIED",
-      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
-      "disagreements": [],
-      "cluster_sources": [
-        {
-          "publisher": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "published_at": "2026-12-09T19:00:00Z",
-          "origin_id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        }
-      ],
-      "independent_origins": [
-        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      ],
-      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
-      "cluster_id": "088d449fc6e35ddcf632723c",
-      "score_components": {
-        "significance": 3,
-        "novelty": 5,
-        "timeliness": 5,
-        "breadth": 4,
-        "educational_value": 5
-      },
-      "editorial_score": 4.25,
-      "ranking_reason": "rate decision: significance 3/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 5/5.",
-      "what_happened": "Federal Reserve published: Federal Reserve issues FOMC statement",
-      "why_it_matters": {
-        "origin": "UNAVAILABLE",
-        "text": "Explanation unavailable today",
-        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      },
-      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
-      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
-    },
-    {
-      "id": "2b86f50090df35e4cdd62fd1",
-      "original_title": "Frank Elderson: Interview with Milano Finanza",
-      "publisher": "ECB",
-      "source_id": "ecb",
-      "canonical_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "event_at": null,
-      "published_at": "2026-12-10T07:00:00Z",
-      "retrieved_at": "2026-12-10T10:34:45.080536Z",
-      "corrected_at": null,
-      "publication_precision": "instant",
-      "original_language": "en",
-      "display_language": "en",
-      "source_tier": "P",
-      "content_type": "official_disclosure",
-      "asset_classes": [
-        "macro",
-        "bonds",
-        "fx"
-      ],
-      "identifiers": [],
-      "permitted_excerpt": "",
-      "primary_source_links": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-      ],
-      "access_restrictions": "public metadata; open publisher for document",
-      "collection_status": "SUCCEEDED",
-      "provenance": {
-        "source_url": "https://www.ecb.europa.eu/rss/press.html",
-        "document_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-        "retrieved_at": "2026-12-10T10:34:45.080536Z",
-        "fixture": false,
-        "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
-        "original_asset_classes": [
-          "macro",
-          "bonds",
-          "fx"
-        ]
-      },
-      "event_type": "speech",
-      "explanation_source": "UNAVAILABLE",
-      "evidence_kind": "confirmed event",
-      "fixture": false,
-      "data_revision": "unknown",
-      "substantive_reviewed": false,
-      "instrument_context": {},
-      "evidence_modifiers": [],
-      "claims": [],
-      "event_key": null,
-      "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "material_update": false,
-      "topic_outcome": "KEEP",
-      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
-      "topic_matched_terms": [],
-      "eligibility": "VERIFIED",
-      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
-      "disagreements": [],
-      "cluster_sources": [
-        {
-          "publisher": "ECB",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-          "published_at": "2026-12-10T07:00:00Z",
-          "origin_id": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-        }
-      ],
-      "independent_origins": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-      ],
-      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
-      "cluster_id": "13d04f39e899f0f21af510b5",
-      "score_components": {
-        "significance": 2,
-        "novelty": 5,
-        "timeliness": 5,
-        "breadth": 4,
-        "educational_value": 4
-      },
-      "editorial_score": 3.75,
-      "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 5/5, breadth 4/5, learning 4/5.",
-      "what_happened": "ECB published: Frank Elderson: Interview with Milano Finanza",
-      "why_it_matters": {
-        "origin": "UNAVAILABLE",
-        "text": "Explanation unavailable today",
-        "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-      },
-      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
-      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
-    },
-    {
-      "id": "94000af7f011c1db0f0d1f19",
-      "original_title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "publisher": "ECB",
-      "source_id": "ecb",
-      "canonical_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "event_at": null,
-      "published_at": "2026-12-09T17:30:00Z",
-      "retrieved_at": "2026-12-10T10:34:45.080536Z",
-      "corrected_at": null,
-      "publication_precision": "instant",
-      "original_language": "en",
-      "display_language": "en",
-      "source_tier": "P",
-      "content_type": "official_disclosure",
-      "asset_classes": [
-        "macro",
-        "bonds",
-        "fx"
-      ],
-      "identifiers": [],
-      "permitted_excerpt": "",
-      "primary_source_links": [
-        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-      ],
-      "access_restrictions": "public metadata; open publisher for document",
-      "collection_status": "SUCCEEDED",
-      "provenance": {
-        "source_url": "https://www.ecb.europa.eu/rss/press.html",
-        "document_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-        "retrieved_at": "2026-12-10T10:34:45.080536Z",
-        "fixture": false,
-        "terms_note": "Reviewed 2026-11-25: ECB permits reproduction with source acknowledgement. Headline and link only.",
-        "original_asset_classes": [
-          "macro",
-          "bonds",
-          "fx"
-        ]
-      },
-      "event_type": "speech",
-      "explanation_source": "UNAVAILABLE",
-      "evidence_kind": "confirmed event",
-      "fixture": false,
-      "data_revision": "unknown",
-      "substantive_reviewed": false,
-      "instrument_context": {},
-      "evidence_modifiers": [],
-      "claims": [],
-      "event_key": null,
-      "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "material_update": false,
-      "topic_outcome": "KEEP",
-      "topic_rule": "official financial authority publication; keyword topic filter applies to secondary reporting only",
-      "topic_matched_terms": [],
-      "eligibility": "VERIFIED",
-      "eligibility_reason": "Primary publication supports the event; issuer claims remain attributed",
-      "disagreements": [],
-      "cluster_sources": [
-        {
-          "publisher": "ECB",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-          "published_at": "2026-12-09T17:30:00Z",
-          "origin_id": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-        }
-      ],
-      "independent_origins": [
-        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-      ],
-      "cluster_reason": "Canonical URL, publisher document ID, exact dated title, or reviewed event key; no name-only merge",
-      "cluster_id": "39f35dbcc49b8f6fa9bbb164",
-      "score_components": {
-        "significance": 2,
-        "novelty": 5,
-        "timeliness": 4,
-        "breadth": 4,
-        "educational_value": 4
-      },
-      "editorial_score": 3.6,
-      "ranking_reason": "speech: significance 2/5 (0 documented modifiers), novelty 5/5, freshness 4/5, breadth 4/5, learning 4/5.",
-      "what_happened": "ECB published: Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "why_it_matters": {
-        "origin": "UNAVAILABLE",
-        "text": "Explanation unavailable today",
-        "source_url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
-      },
-      "what_confirmed": "The source published the linked document. Its claims remain attributable to the publisher.",
-      "what_uncertain": "Broader effects are unknown. No single cause established for any price movement."
-    }
-  ],
-  "top_ids": [
-    "8855bc9babf29b29ce20c7e5",
-    "2b86f50090df35e4cdd62fd1",
-    "94000af7f011c1db0f0d1f19"
-  ],
+  "stories": [],
+  "top_ids": [],
   "learning": {
-    "id": "policy-rate",
-    "term": "Policy rate",
-    "explanation": "A central bank’s policy rate helps influence short-term borrowing costs. Other interest rates also depend on risk and expectations.",
+    "id": "cash-flow",
+    "term": "Cash flow",
+    "explanation": "Cash flow records cash moving in and out. Accrual accounting can recognize revenue or expenses at different times.",
     "event_types": [
-      "rate_decision"
+      "earnings"
     ],
-    "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/key_interest_rates.en.html",
+    "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide",
     "review_status": "needs human review",
     "reviewed_by": null,
     "reviewed_at": null,
     "link_verified": false,
-    "tied_to": "8855bc9babf29b29ce20c7e5",
-    "context": "Related to a featured story"
+    "tied_to": null,
+    "context": "Not tied to today's news"
   },
   "research_shelf": [],
   "corrections": [],
