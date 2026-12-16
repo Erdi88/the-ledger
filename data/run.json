@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T16:07:56.822860Z",
+  "at": "2026-12-16T09:55:58.163385Z",
   "fixture": false,
   "verification_status": "LIVE-VERIFIED",
   "source_health": [
@@ -8,15 +8,15 @@
       "publisher": "Federal Reserve",
       "status": "SUCCEEDED",
       "reason": null,
-      "checked_at": "2026-12-15T16:07:56.822860Z",
-      "last_success": "2026-12-15T16:07:56.822860Z",
-      "last_nonempty_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
+      "last_success": "2026-12-16T09:55:58.163385Z",
+      "last_nonempty_at": "2026-12-16T09:55:58.163385Z",
       "failures": 0,
       "item_count": 20,
       "newest_published_at": "2026-12-11T16:00:00Z",
-      "publication_latency_hours": 96.13,
+      "publication_latency_hours": 113.93,
       "http_status": 200,
-      "latency_ms": 1941.2,
+      "latency_ms": 1993.1,
       "final_url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "body_sha256": "8727b4aef005dbdfaa1f21a56e96895b65a5f13da55f31cedd91830c7d5c3399",
       "structure_valid": true
@@ -26,15 +26,15 @@
       "publisher": "ECB",
       "status": "SUCCEEDED",
       "reason": null,
-      "checked_at": "2026-12-15T16:07:56.822860Z",
-      "last_success": "2026-12-15T16:07:56.822860Z",
-      "last_nonempty_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
+      "last_success": "2026-12-16T09:55:58.163385Z",
+      "last_nonempty_at": "2026-12-16T09:55:58.163385Z",
       "failures": 0,
       "item_count": 15,
       "newest_published_at": "2026-12-14T16:40:00Z",
-      "publication_latency_hours": 23.47,
+      "publication_latency_hours": 41.27,
       "http_status": 200,
-      "latency_ms": 4995.2,
+      "latency_ms": 4980.0,
       "final_url": "https://www.ecb.europa.eu/rss/press.html",
       "body_sha256": "affd3ebb3c35950c5822df7867fe7c46959bbff5d0126f51ef14a6020e8c94d0",
       "structure_valid": true
@@ -44,15 +44,15 @@
       "publisher": "BLS",
       "status": "SUCCEEDED",
       "reason": null,
-      "checked_at": "2026-12-15T16:07:56.822860Z",
-      "last_success": "2026-12-15T16:07:56.822860Z",
-      "last_nonempty_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
+      "last_success": "2026-12-16T09:55:58.163385Z",
+      "last_nonempty_at": "2026-12-16T09:55:58.163385Z",
       "failures": 0,
       "item_count": 1,
       "newest_published_at": "2026-12-15T13:32:47Z",
-      "publication_latency_hours": 2.59,
+      "publication_latency_hours": 20.39,
       "http_status": 200,
-      "latency_ms": 1791.3,
+      "latency_ms": 1994.6,
       "final_url": "https://www.bls.gov/feed/bls_latest.rss",
       "body_sha256": "1996cd2b378d2201b29d14d63ecf26a1cc6e4b7cebbadd31d34be50f3b14a5d6",
       "structure_valid": true
@@ -62,15 +62,15 @@
       "publisher": "BIS",
       "status": "SUCCEEDED",
       "reason": null,
-      "checked_at": "2026-12-15T16:07:56.822860Z",
-      "last_success": "2026-12-15T16:07:56.822860Z",
-      "last_nonempty_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
+      "last_success": "2026-12-16T09:55:58.163385Z",
+      "last_nonempty_at": "2026-12-16T09:55:58.163385Z",
       "failures": 0,
       "item_count": 6,
       "newest_published_at": "2026-12-15T00:00:00Z",
-      "publication_latency_hours": 16.13,
+      "publication_latency_hours": 33.93,
       "http_status": 200,
-      "latency_ms": 2007.8,
+      "latency_ms": 1104.2,
       "final_url": "https://www.bis.org/doclist/all_pressrels.rss",
       "body_sha256": "64010555f0af401fffc96e8cf17bacbd650b145262354ceb1a4ec9182698add4",
       "structure_valid": true
@@ -80,17 +80,17 @@
       "publisher": "SEC press releases",
       "status": "SUCCEEDED",
       "reason": null,
-      "checked_at": "2026-12-15T16:07:56.822860Z",
-      "last_success": "2026-12-15T16:07:56.822860Z",
-      "last_nonempty_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
+      "last_success": "2026-12-16T09:55:58.163385Z",
+      "last_nonempty_at": "2026-12-16T09:55:58.163385Z",
       "failures": 0,
       "item_count": 25,
-      "newest_published_at": "2026-12-14T16:45:00Z",
-      "publication_latency_hours": 23.38,
+      "newest_published_at": "2026-12-15T18:00:14Z",
+      "publication_latency_hours": 15.93,
       "http_status": 200,
-      "latency_ms": 1998.2,
+      "latency_ms": 1966.7,
       "final_url": "https://www.sec.gov/news/pressreleases.rss",
-      "body_sha256": "39000125ae4395c0ecdf684e11a5885e899da522e454eb852a36a1e9fca85372",
+      "body_sha256": "4443d713b32f4ca670d4dae307ef87d2d2db9d39b99d9f126c51db7e7e27d19f",
       "structure_valid": true
     }
   ],
@@ -119,7 +119,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No sources succeeded or configured"
     },
     "funds": {
@@ -130,7 +130,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     },
     "crypto": {
@@ -141,7 +141,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     },
     "macro": {
@@ -154,7 +154,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "bonds": {
@@ -167,7 +167,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "fx": {
@@ -179,7 +179,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "commodities": {
@@ -188,7 +188,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No sources succeeded or configured"
     },
     "derivatives": {
@@ -199,12 +199,12 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     }
   },
   "published_locally": true,
   "deployable": true,
   "reason": null,
-  "rejected_or_disputed": 10
+  "rejected_or_disputed": 11
 }

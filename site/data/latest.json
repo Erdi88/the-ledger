@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
-  "edition_at": "2026-12-15T16:07:56.822860Z",
+  "date": "2026-12-16",
+  "edition_at": "2026-12-16T09:55:58.163385Z",
   "status": "PARTIAL",
   "fixture": false,
   "verification_status": "LIVE-VERIFIED",
@@ -17,7 +17,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No sources succeeded or configured"
     },
     "funds": {
@@ -28,7 +28,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     },
     "crypto": {
@@ -39,7 +39,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     },
     "macro": {
@@ -52,7 +52,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "bonds": {
@@ -65,7 +65,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "fx": {
@@ -77,7 +77,7 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": null
     },
     "commodities": {
@@ -86,7 +86,7 @@
       "checked_sources": [],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No sources succeeded or configured"
     },
     "derivatives": {
@@ -97,24 +97,24 @@
       ],
       "failed_sources": [],
       "failed_critical_sources": [],
-      "checked_at": "2026-12-15T16:07:56.822860Z",
+      "checked_at": "2026-12-16T09:55:58.163385Z",
       "reason": "No critical source configured"
     }
   },
   "filter_summary": {
-    "filtered_count": 52,
+    "filtered_count": 51,
     "total_count": 67
   },
   "stories": [],
   "top_ids": [],
   "learning": {
-    "id": "leverage",
-    "term": "Leverage",
-    "explanation": "Leverage creates exposure larger than the capital committed. It can magnify both changes in value and losses.",
+    "id": "inventory",
+    "term": "Energy inventories",
+    "explanation": "Inventories measure stored supplies at a stated date. Definitions and coverage differ between reports.",
     "event_types": [
-      "emergency"
+      "energy_report"
     ],
-    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/margin",
+    "url": "https://www.eia.gov/petroleum/supply/weekly/",
     "review_status": "needs human review",
     "reviewed_by": null,
     "reviewed_at": null,
