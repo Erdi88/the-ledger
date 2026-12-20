@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:54:44.829342Z",
+  "generated_at": "2026-12-20T15:33:06.746940Z",
   "filtered_count": 43,
   "total_count": 53,
   "items": [
@@ -9,7 +9,7 @@
       "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "published_at": "2026-12-11T16:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -20,7 +20,7 @@
       "headline": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "published_at": "2026-12-10T16:45:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -31,7 +31,7 @@
       "headline": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_at": "2026-12-09T19:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -42,7 +42,7 @@
       "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "published_at": "2026-12-09T19:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -53,7 +53,7 @@
       "headline": "Federal Reserve Board announces approval of application by First Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "published_at": "2026-12-04T21:30:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -64,7 +64,7 @@
       "headline": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "published_at": "2026-12-01T21:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -75,7 +75,7 @@
       "headline": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "published_at": "2026-11-25T20:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -86,7 +86,7 @@
       "headline": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "published_at": "2026-11-25T20:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -97,7 +97,7 @@
       "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "published_at": "2026-11-24T19:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -108,7 +108,7 @@
       "headline": "Federal Reserve announces College Fed Challenge winners",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
       "published_at": "2026-11-20T21:15:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -119,7 +119,7 @@
       "headline": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
       "published_at": "2026-11-20T15:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -130,7 +130,7 @@
       "headline": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
       "published_at": "2026-11-19T16:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -141,7 +141,7 @@
       "headline": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "published_at": "2026-11-18T19:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -152,7 +152,7 @@
       "headline": "Agencies extend comment period for proposed third-party risk management guidance",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
       "published_at": "2026-11-13T21:15:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -163,7 +163,7 @@
       "headline": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
       "published_at": "2026-11-12T18:30:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -174,7 +174,7 @@
       "headline": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "published_at": "2026-11-12T17:45:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -185,7 +185,7 @@
       "headline": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
       "published_at": "2026-11-12T16:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -196,7 +196,7 @@
       "headline": "Major Economic Indicators Latest Numbers",
       "link": "https://www.bls.gov/bls/",
       "published_at": "2026-12-18T15:02:04Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "source content type is pointer",
       "matched_terms": []
@@ -207,7 +207,7 @@
       "headline": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
       "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
       "published_at": "2026-12-08T00:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -218,7 +218,7 @@
       "headline": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
       "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
       "published_at": "2026-12-03T00:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -229,7 +229,7 @@
       "headline": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
       "link": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
       "published_at": "2026-11-25T00:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -240,7 +240,7 @@
       "headline": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
       "link": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
       "published_at": "2026-11-18T00:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -251,7 +251,7 @@
       "headline": "Appointments to BIS global payments standard-setting body and Consultative Council for the Americas",
       "link": "https://www.bis.org/media-releases/20261110-appointments-bis-global-payments-standard-setting-body-and-consultative-council-americas",
       "published_at": "2026-11-10T00:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -262,7 +262,7 @@
       "headline": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
       "published_at": "2026-12-11T19:00:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -273,7 +273,7 @@
       "headline": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
       "published_at": "2026-12-11T17:39:07Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -284,7 +284,7 @@
       "headline": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
       "published_at": "2026-12-11T16:18:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -295,7 +295,7 @@
       "headline": "SEC Publishes Staff Report on Capital-Raising Dynamics",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
       "published_at": "2026-12-11T15:20:46Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -306,7 +306,7 @@
       "headline": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
       "published_at": "2026-12-10T14:57:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -317,7 +317,7 @@
       "headline": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "published_at": "2026-12-08T14:06:33Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -328,7 +328,7 @@
       "headline": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
       "published_at": "2026-12-08T12:10:05Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -339,7 +339,7 @@
       "headline": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
       "published_at": "2026-12-07T17:58:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -350,7 +350,7 @@
       "headline": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "published_at": "2026-12-07T17:09:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -361,7 +361,7 @@
       "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "published_at": "2026-12-04T13:55:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -372,7 +372,7 @@
       "headline": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
       "published_at": "2026-12-04T11:47:02Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -383,7 +383,7 @@
       "headline": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
       "published_at": "2026-12-02T18:15:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -394,7 +394,7 @@
       "headline": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
       "published_at": "2026-12-01T21:00:52Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -405,7 +405,7 @@
       "headline": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
       "published_at": "2026-11-25T14:10:24Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -416,7 +416,7 @@
       "headline": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
       "published_at": "2026-11-20T18:03:24Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -427,7 +427,7 @@
       "headline": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
       "published_at": "2026-11-20T14:28:28Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -438,7 +438,7 @@
       "headline": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "published_at": "2026-11-19T14:39:02Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -449,7 +449,7 @@
       "headline": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
       "published_at": "2026-11-13T16:57:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -460,7 +460,7 @@
       "headline": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
       "published_at": "2026-11-10T16:15:35Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
@@ -471,7 +471,7 @@
       "headline": "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers",
       "published_at": "2026-11-04T16:28:00Z",
-      "retrieved_at": "2026-12-20T09:54:44.829342Z",
+      "retrieved_at": "2026-12-20T15:33:06.746940Z",
       "outcome": "DROP",
       "rule": "outside configured content-type recency window",
       "matched_terms": []
