@@ -1,7 +1,7 @@
 {
   "stale": true,
   "reason": "Missing critical coverage: macro, equities",
-  "attempted_at": "2026-12-25T11:19:16.800926Z",
+  "attempted_at": "2026-12-26T10:48:09.734801Z",
   "missing": [
     "macro",
     "equities"
