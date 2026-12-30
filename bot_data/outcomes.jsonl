@@ -16,3 +16,15 @@
 {"benchmark_return": 0.03288, "correct": false, "excess_return": -0.07017, "id": "2026-11-25-COST-1m", "price_due": 1053.08, "realized_return": -0.03729, "resolved_on": "2026-12-28", "went_up": false}
 {"benchmark_return": 0.03288, "correct": false, "excess_return": -0.05178, "id": "2026-11-25-AAPL-1m", "price_due": 343.76, "realized_return": -0.01889, "resolved_on": "2026-12-28", "went_up": false}
 {"benchmark_return": 0.03288, "correct": null, "excess_return": -0.09625, "id": "2026-11-25-HD-1m", "price_due": 331.55, "realized_return": -0.06337, "resolved_on": "2026-12-28", "went_up": false}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.05623, "id": "2026-11-25-EQNR.OL-1m", "price_due": 389.5, "realized_return": 0.01169, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": 0.1767, "id": "2026-11-25-SUBC.OL-1m", "price_due": 405.0, "realized_return": 0.24462, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": false, "excess_return": -0.0726, "id": "2026-11-25-DNB.OL-1m", "price_due": 318.9, "realized_return": -0.00468, "resolved_on": "2026-12-28", "went_up": false}
+{"benchmark_return": 0.06792, "correct": null, "excess_return": -0.07057, "id": "2026-11-25-MOWI.OL-1m", "price_due": 225.8, "realized_return": -0.00265, "resolved_on": "2026-12-28", "went_up": false}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.02909, "id": "2026-11-25-TEL.OL-1m", "price_due": 139.1, "realized_return": 0.03883, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": 0.00379, "id": "2026-11-25-YAR.OL-1m", "price_due": 403.5, "realized_return": 0.07171, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": null, "excess_return": -0.02666, "id": "2026-11-25-NHY.OL-1m", "price_due": 66.12, "realized_return": 0.04126, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.00387, "id": "2026-11-25-ORK.OL-1m", "price_due": 111.3, "realized_return": 0.06405, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.01716, "id": "2026-11-25-AKRBP.OL-1m", "price_due": 316.7, "realized_return": 0.05076, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.01011, "id": "2026-11-25-STB.OL-1m", "price_due": 208.6, "realized_return": 0.05781, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": true, "excess_return": -0.02044, "id": "2026-11-25-GJF.OL-1m", "price_due": 295.6, "realized_return": 0.04748, "resolved_on": "2026-12-28", "went_up": true}
+{"benchmark_return": 0.06792, "correct": false, "excess_return": -0.0958, "id": "2026-11-25-SALM.OL-1m", "price_due": 558.0, "realized_return": -0.02787, "resolved_on": "2026-12-28", "went_up": false}
